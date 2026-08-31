@@ -95,7 +95,7 @@ elif chart_type == "Line Chart":
 
     chart_data = (
         df.groupby(
-            pd.Grouper(key="Order Date", freq="M")
+            pd.Grouper(key="Order Date", freq="ME")
         )[selected_column]
         .sum()
         .reset_index()
