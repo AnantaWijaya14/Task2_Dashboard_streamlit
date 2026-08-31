@@ -24,17 +24,17 @@ Aplikasi ini menyediakan tiga jenis grafik dinamis yang dapat diubah sesuai kebu
 ### 1. Bar Chart (Grafik Batang)
 Digunakan untuk membandingkan nilai total antar kategori produk. *(Contoh: Analisis jumlah Quantity pada kategori Furniture, Office Supplies, dan Technology).*
 
-![Bar Chart](barchart.jpg)
+![Bar Chart](barchart.png)
 
 ### 2. Line Chart (Grafik Garis)
 Digunakan untuk melihat tren pergerakan data dari waktu ke waktu yang dikelompokkan pada akhir bulan (Month-End). *(Contoh: Fluktuasi Profit bulanan).*
 
-![Line Chart](linechart.jpg)
+![Line Chart](linechart.png)
 
 ### 3. Scatter Plot (Diagram Pencar)
 Digunakan untuk memetakan korelasi antara Sales (Sumbu X) dan Profit/Quantity (Sumbu Y). Titik-titik data dibedakan warnanya berdasarkan Kategori produk, dan dilengkapi dengan tooltip hover interaktif.
 
-![Scatter Plot](scatterplot.jpg)
+![Scatter Plot](scatterplot.png)
 
 ## Struktur Direktori
 
